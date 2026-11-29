@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { cookies } from "next/headers";
-import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Inter, Space_Grotesk, JetBrains_Mono, Ubuntu, Ubuntu_Mono } from "next/font/google";
 import "./globals.css";
 import ClientLayout from "./client-layout";
 import Loader from "@/components/Loader";
@@ -10,6 +10,8 @@ import { parseTheme, THEME_COLOR } from "@/utils/theme";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space-grotesk", display: "swap" });
 const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains-mono", display: "swap" });
+const ubuntu = Ubuntu({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--font-ubuntu", display: "swap" });
+const ubuntuMono = Ubuntu_Mono({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-ubuntu-mono", display: "swap" });
 
 export const metadata: Metadata = {
   title: {
@@ -20,7 +22,7 @@ export const metadata: Metadata = {
   applicationName: `${SITE.name} Portfolio`,
   authors: [{ name: SITE.name }],
   generator: "Next.js",
-  keywords: ["Mukesh Suthar", "Full Stack Developer", "NestJS", "Next.js", "Laravel", "SaaS", "portfolio"],
+  keywords: ["Mukesh Suthar", "Backend Developer", "NestJS", "Next.js", "Laravel", "SaaS", "portfolio"],
   creator: SITE.name,
   openGraph: {
     type: "website",
@@ -54,7 +56,7 @@ export default async function RootLayout({
     <html
       lang="en"
       data-theme={theme}
-      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
+      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} ${ubuntu.variable} ${ubuntuMono.variable}`}
     >
       <body>
         <Loader />

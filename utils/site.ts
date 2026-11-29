@@ -1,8 +1,8 @@
 export const SITE = {
     name: "Mukesh Suthar",
-    role: "Full Stack Developer",
+    role: "Backend Developer",
     description:
-        "Full Stack Developer with 2+ years of experience building scalable SaaS applications, real-time WebSocket systems, and high-performance backends with NestJS, Next.js, and Laravel.",
+        "Backend Developer with 2+ years of experience building scalable SaaS applications, real-time WebSocket systems, and high-performance backends with NestJS, Next.js, and Laravel.",
     email: "mukeshsuthar6142@gmail.com",
     phone: "+919016281095",
     phoneDisplay: "+91 9016281095",

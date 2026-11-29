@@ -1,10 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FF6B6B"/>
-      <stop offset="1" stop-color="#FF9A5A"/>
+    <linearGradient id="cyanGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00F2FE"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF7A50"/>
+      <stop offset="100%" stop-color="#FF5E5E"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="15" fill="url(#g)"/>
-  <path d="M18 45V20l14 16 14-16v25" fill="none" stroke="#1F0D0B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Obsidian Rounded Base -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0D0E13" stroke="#1E2433" stroke-width="1.5"/>
+
+  <!-- HUD Corner Brackets -->
+  <g fill="none" stroke="#00F2FE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 8 15 V 9 A 1 1 0 0 1 9 8 H 15"/>
+    <path d="M 49 8 H 55 A 1 1 0 0 1 56 9 V 15"/>
+    <path d="M 8 49 V 55 A 1 1 0 0 0 9 56 H 15"/>
+    <path d="M 49 56 H 55 A 1 1 0 0 0 56 55 V 49"/>
+  </g>
+
+  <!-- < -->
+  <path d="M 16 25 L 10 31 L 16 37" fill="none" stroke="url(#cyanGrad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- M -->
+  <path d="M 21 39 V 23 L 27.5 32 L 34 23 V 39" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- / -->
+  <path d="M 43 22 L 38 40" fill="none" stroke="url(#coralGrad)" stroke-width="4.2" stroke-linecap="round"/>
+
+  <!-- > -->
+  <path d="M 48 25 L 54 31 L 48 37" fill="none" stroke="url(#cyanGrad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bottom Status Dot -->
+  <circle cx="32" cy="51" r="3.5" fill="none" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2"/>
+  <circle cx="32" cy="51" r="2" fill="#10B981"/>
 </svg>

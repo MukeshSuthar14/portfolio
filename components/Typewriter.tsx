@@ -1,7 +1,7 @@
 "use client";
 import React, { useEffect, useState } from 'react';
 
-const roles = ["Full Stack Developer", "Backend Developer", "SaaS Engineer"];
+const roles = ["Backend Developer", "SaaS Architect", "System Engineer"];
 
 const TYPE_MS = 90;
 const DELETE_MS = 45;
